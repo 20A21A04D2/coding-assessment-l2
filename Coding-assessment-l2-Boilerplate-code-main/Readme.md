@@ -23,8 +23,8 @@ This is my solution for the **Coding Assessment L2**. I have implemented the UI 
 
 ## 🔗 Submission Details
 
-- **GitHub Repo**: [Your GitHub Link Here]
-- **Hosted Link**: [Your Hosted Project Link Here]
+- **GitHub Repo**: 
+- **Hosted Link**: https://coding-assessment-l2-czwn.vercel.app/
 
 ---
 
