@@ -23,7 +23,7 @@ This is my solution for the **Coding Assessment L2**. I have implemented the UI 
 
 ## 🔗 Submission Details
 
-- **GitHub Repo**: 
+- **GitHub Repo**: https://github.com/20A21A04D2/coding-assessment-l2/tree/main/Coding-assessment-l2-Boilerplate-code-main
 - **Hosted Link**: https://coding-assessment-l2-czwn.vercel.app/
 
 ---
