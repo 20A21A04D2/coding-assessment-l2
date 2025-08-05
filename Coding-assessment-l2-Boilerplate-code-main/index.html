@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bundle Builder</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bundle-container">
+      <h1 class="bundle-title">Buy 3 and Save 30%</h1>
+
+      <div class="bundle-content">
+        
+        <div class="products-grid" id="productsGrid">
+          
+        </div>
+
+        
+        <div class="bundle-sidebar">
+          <div class="sidebar-header">
+            <h3>Create a Bundle</h3>
+            <p class="sidebar-subtitle">
+              Add at <strong>least 3</strong> products and
+              <strong>Save 30%</strong>.
+            </p>
+          </div>
+
+          <div class="progress-bar-container">
+            <div class="progress-bar">
+              <div class="progress-fill" id="progressFill"></div>
+            </div>
+          </div>
+
+        
+          <div class="selected-items-list" id="selectedItemsList">
+            
+          </div>
+
+         
+          <div class="pricing-section">
+            <div class="discount-row" id="discountRow">
+              <span>Discount</span>
+              <span id="discountAmount">- $135.00 (30%)</span>
+            </div>
+            <div class="subtotal-row">
+              <span class="subtotal-label">Subtotal</span>
+              <span class="subtotal-amount" id="subtotalAmount">$315.00</span>
+            </div>
+          </div>
+
+          
+          <button class="add-to-cart-btn" id="addToCartBtn">
+            <span>Add 3 Items to Cart</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M9 18L15 12L9 6"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
